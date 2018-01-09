@@ -1,1 +1,6 @@
-Place holder.
+Besides the location data for the HII regions, meta-data is needed regarding the basic galaxy parameters and control data is needed to guide program execution.  
+
+<Target,TType,RA2000,DE2000,X0,X1,DX,Y0,Y1,DY,Ytype,Catalog,PA,Incl,Dist>
+M33,Galaxies,23.4625,30.660277,0,40,2,0,30,2,Lin,HII_Tags01.csv,23.0,54.0,2.723E6
+M81,Galaxies,148.8875,69.06583,0,20,2,0,30,2,Lin,Hill_H_II_Tags.csv,58.0,157.0,11.74E6
+M101,Galaxies,210.8000,54.34861,0,40,2,0,80,20,Lin,M101_H_II_Tags.csv,0.0,0.0,20.87E6>
