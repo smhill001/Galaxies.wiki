@@ -1,3 +1,4 @@
+## General Overview
 Currently the control and meta-data are spread across two text files. There is some"cross-contamination" of intention and name space that needs to be resolved. Also, there needs to be a more clear file naming convention since it would be best to construct file names and paths as automatically as possible. I would like to align the metadata and control model with that used by the Photometry project. That project more clearly separates plotting, astrophysical and control data.
 
 
