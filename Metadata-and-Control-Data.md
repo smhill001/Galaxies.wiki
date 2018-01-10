@@ -4,7 +4,9 @@ Currently the control and meta-data are spread across two text files. There is s
 At this time (1/10/18) I believe the best model for metadata is to have three files: plotting configuration, measurement configuration, and astrophysical properties. The plotting configuration would be the primary configuration file, driving the target plot to be generated. This plot could include multiple target object and/or multiple measurements. The primary key would be the measurement target. The measurement and astrophysical files might reference other files such as the actual measurement or reference catalog data.
 
 ##Plotting Configuration
-Besides the location data for the HII regions, meta-data is needed regarding the basic galaxy parameters and control data is needed to guide program execution. The basic galaxy data are shown below and are contained in a configuration file.
+The purpose of this configuration file is to provide all metadata needed to create a given plot. This metadata is adjusted according to the intent of the plot and depending on the astronomical targets. This is a text file that is read and instantiated by the class spec_plot_params <<<fix>>>. This file is co-located with the source code for the Galaxies project and as such is also configuration managed in Git. The current version of this file includes data that should be moved to a yet to be created astrophysical properties file.
+
+
 
 `Target,TType,RA2000,DE2000,X0,X1,DX,Y0,Y1,DY,Ytype,Catalog,PA,Incl,Dist`
 `M33,Galaxies,23.4625,30.660277,0,40,2,0,30,2,Lin,HII_Tags01.csv,23.0,54.0,2.723E6`
