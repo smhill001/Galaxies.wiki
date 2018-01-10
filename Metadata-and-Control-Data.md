@@ -11,9 +11,9 @@ The metadata fields are:
 2. Target Type - Indicates the type of target. In this case "Galaxies." The field is primarily used for control or potentially for automatically building file paths
 3. RA2000 - The J2000 right ascension in degrees. MOVE TO ASTROPHYSICS FILE.
 4. DE2000 - The J2000 declination in degrees. MOVE TO ASTROPHYSICS FILE.
-5. X0 - This is the beginning x-axis value for the plot
-6. X1 - This is the ending x-axis value for the plot
-7. DX - This is the number of ticks along the x-axis
+5. X0 - This is the beginning x-axis value for the plot, here the minimum radial distance from the galaxy center in arcmin.
+6. X1 - This is the ending x-axis value for the plot, here the maximum radial distance from the galaxy center in arcmin.
+7. DX - This is the x-axis increment, in this case radial bin size in arcmin. It is also the increment for tick marks.
 8. Y0 - This is the beginning y-axis value for the plot
 9. Y1 - This is the ending y-axis value for the plot
 10. DY - This is the number of ticks along the x-axis
