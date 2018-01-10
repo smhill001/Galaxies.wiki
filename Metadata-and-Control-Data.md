@@ -6,7 +6,12 @@ At this time (1/10/18) I believe the best model for metadata is to have three fi
 ##Plotting Configuration
 The purpose of this configuration file is to provide all metadata needed to create a given plot. This metadata is adjusted according to the intent of the plot and depending on the astronomical targets. This is a text file that is read and instantiated by the class spec_plot_params <<<fix>>>. This file is co-located with the source code for the Galaxies project and as such is also configuration managed in Git. The current version of this file includes data that should be moved to a yet to be created astrophysical properties file.
 
-
+The metadata fields are:
+1. Target - This is an identifier, a Messier number or NGC number
+1. Target Type - Indicates the type of target. In this case "Galaxies." The field is primarily used for control or potentially for automatically building file paths
+1. RA2000 - The J2000 right ascension in degrees. MOVE TO ASTROPHYSICS FILE.
+1. DE2000 - The J2000 declination in degrees. MOVE TO ASTROPHYSICS FILE.
+1. 
 
 `Target,TType,RA2000,DE2000,X0,X1,DX,Y0,Y1,DY,Ytype,Catalog,PA,Incl,Dist`
 `M33,Galaxies,23.4625,30.660277,0,40,2,0,30,2,Lin,HII_Tags01.csv,23.0,54.0,2.723E6`
