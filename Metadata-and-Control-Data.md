@@ -17,6 +17,13 @@ The metadata fields are:
 8. Y0 - This is the beginning y-axis value for the plot, here general set to zero for the histogram plot. NOTE THAT FOR THE POS DENSITY PLOT, Y1 IS HARD CODED. THIS SHOULD BE DONE AS A SEPARATE PLOT TYPE, JUST LIKE ITS DONE FOR BINARY STARS.
 9. Y1 - This is the ending y-axis value for the plot, here set to be above the maximum expected in histogram plot. NOTE THAT FOR THE POS DENSITY PLOT, Y1 IS HARD CODED. THIS SHOULD BE DONE AS A SEPARATE PLOT TYPE, JUST LIKE ITS DONE FOR BINARY STARS.
 10. Dx - This is the y-axis increment for tick marks on the histogram plot.
+11. Ytype - This is the y-axis type, either 'log' or 'lin'
+12. Catalog - This is the catalog file name for either observations or reference. THIS SHOULD BE SEPARATED OUT INTO ASTROPHYSICAL PROPERTIES FOR REFERENCE CATALOGS AND INTO MEASUREMENT CONFIGURATION FOR OBSERVATION LISTS.
+13. PA - This is the galaxy's position angle. MOVE TO ASTROPHYSICS FILE.
+14. Incl - This is the galaxy's inclination angle. MOVE TO ASTROPHYSICS FILE.
+15. Dist - This is the galaxies distance in light years (TBC).  MOVE TO ASTROPHYSICS FILE.
+16. Size/Apparent Size - SHOULD ADD THIS TO THE ASTROPHYSICS FILE. WHICHEVER IS USED, IT SHOULD BE TIED TO THE DISTANCE SO THAT YOU CAN MOVE EASILY BETWEEN ACTUAL AND APPARENT SIZE.
+
 
 `Target,TType,RA2000,DE2000,X0,X1,DX,Y0,Y1,DY,Ytype,Catalog,PA,Incl,Dist`
 `M33,Galaxies,23.4625,30.660277,0,40,2,0,30,2,Lin,HII_Tags01.csv,23.0,54.0,2.723E6`
