@@ -8,10 +8,15 @@ The purpose of this configuration file is to provide all metadata needed to crea
 
 The metadata fields are:
 1. Target - This is an identifier, a Messier number or NGC number
-1. Target Type - Indicates the type of target. In this case "Galaxies." The field is primarily used for control or potentially for automatically building file paths
-1. RA2000 - The J2000 right ascension in degrees. MOVE TO ASTROPHYSICS FILE.
-1. DE2000 - The J2000 declination in degrees. MOVE TO ASTROPHYSICS FILE.
-1. 
+2. Target Type - Indicates the type of target. In this case "Galaxies." The field is primarily used for control or potentially for automatically building file paths
+3. RA2000 - The J2000 right ascension in degrees. MOVE TO ASTROPHYSICS FILE.
+4. DE2000 - The J2000 declination in degrees. MOVE TO ASTROPHYSICS FILE.
+5. X0 - This is the beginning x-axis value for the plot
+6. X1 - This is the ending x-axis value for the plot
+7. DX - This is the number of ticks along the x-axis
+8. Y0 - This is the beginning y-axis value for the plot
+9. Y1 - This is the ending y-axis value for the plot
+10. DY - This is the number of ticks along the x-axis
 
 `Target,TType,RA2000,DE2000,X0,X1,DX,Y0,Y1,DY,Ytype,Catalog,PA,Incl,Dist`
 `M33,Galaxies,23.4625,30.660277,0,40,2,0,30,2,Lin,HII_Tags01.csv,23.0,54.0,2.723E6`
