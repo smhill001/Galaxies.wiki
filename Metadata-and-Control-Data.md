@@ -32,4 +32,15 @@ The metadata fields are:
 
 I think the code that reads this configuration file may exist (in part?) in other repositories and should be consolidated under a meta-data project.
 
-Control data 
+## Measurements (not a Measurement Configuration File)
+This file currently contains the point-and-click source locations of HII regions from working with Aladin. There is one file per galaxy. The files exported by Aladin have been converted to CSVs for ease of reading by Python. 
+
+The data fields are:
+1. Object - This is an identifier for the target of the location measurement. The default value appears to be "source."
+2. Cont_Flag - Unknown
+3. RAJ2000 - J2000 right ascension in degrees
+4. DEJ2000 - J2000 declination in degrees
+5. X - Unknown
+6. Y - Unknown
+7. Label_Flag - Unknown, but the default value appears to be "FALSE."
+8. Info - Unknown. Appears to be an enumeration of the Tag number as a default. Also it can contain arrow (and presumable other annotation) data.
