@@ -1,6 +1,7 @@
-## General Overview
+## General Information
 Currently the control and meta-data are spread across two text files. There is some"cross-contamination" of intention and name space that needs to be resolved. Also, there needs to be a more clear file naming convention since it would be best to construct file names and paths as automatically as possible. I would like to align the metadata and control model with that used by the Photometry project. That project more clearly separates plotting, astrophysical and control data.
 
+At this time (1/10/18) I believe the best model for metadata is to have three files: plotting configuration, measurement configuration, and astrophysical properties. The plotting configuration would be the primary configuration file, driving the target plot to be generated. This plot could include multiple target object and/or multiple measurements. The primary key would be the measurement target.
 
 Besides the location data for the HII regions, meta-data is needed regarding the basic galaxy parameters and control data is needed to guide program execution. The basic galaxy data are shown below and are contained in a configuration file.
 
