@@ -19,7 +19,7 @@ The metadata fields are:
 12. Catalog - This is the catalog file name for either observations or reference. THIS SHOULD BE SEPARATED OUT INTO ASTROPHYSICAL PROPERTIES FOR REFERENCE CATALOGS AND INTO MEASUREMENT CONFIGURATION FOR OBSERVATION LISTS.
 
 ## Galaxy Parameters
-
+A key thing here is that I need a way to add tracability to the original source studies yielding the galaxy parameters. I may even need to add the capability to add alternate versions of the parameters.
 1. Target - This is an identifier, a Messier number or NGC number
 2. Target Type - Indicates the type of target. In this case "Galaxies." The field is primarily used for control or potentially for automatically building file paths
 3. RA2000 - The J2000 right ascension in degrees. 
@@ -27,7 +27,7 @@ The metadata fields are:
 13. PA - This is the galaxy's position angle. MOVE TO ASTROPHYSICS FILE.
 14. Incl - This is the galaxy's inclination angle. MOVE TO ASTROPHYSICS FILE.
 15. Dist - This is the galaxies distance in light years (TBC).  MOVE TO ASTROPHYSICS FILE.
-16. Size/Apparent Size - SHOULD ADD THIS TO THE ASTROPHYSICS FILE. WHICHEVER IS USED, IT SHOULD BE TIED TO THE DISTANCE SO THAT YOU CAN MOVE EASILY BETWEEN ACTUAL AND APPARENT SIZE.
+16. AppSize - Apparent Size of the major axis in arcmin.
 
 ## Measurements (not a Measurement Configuration File)
 This file currently contains the point-and-click source locations of HII regions from working with Aladin. There is one file per galaxy. The files exported by Aladin have been converted to CSVs for ease of reading by Python. 
