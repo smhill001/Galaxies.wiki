@@ -24,15 +24,15 @@ A key thing here is that I need a way to add tracability to the original source 
 The fields are:
 1. Target - This is an identifier, a Messier number or NGC number
 2. Target Type - Indicates the type of target. In this case "Galaxies." The field is primarily used for control or potentially for automatically building file paths
-3. RA2000 - The J2000 right ascension in degrees. 
-4. DE2000 - The J2000 declination in degrees.
+3. RA2000 - The J2000 right ascension in degrees
+4. DE2000 - The J2000 declination in degrees
 5. Distance - This is the galaxies distance in light years (TBC).
 6. DistUnits - Depends on type of object, e.g., "AU" or "LY"
 7. mV - Visual band integrated magnitude
-8. PA* - This is the galaxy's position angle.
-9. Incl* - This is the galaxy's inclination angle.
-10. AppSize* - Apparent Size of the major axis in arcmin.
-11. Classification* - Tully-Fisher
+8. *PA - This is the galaxy's position angle
+9. *Incl - This is the galaxy's inclination angle
+10. *AppSize - Apparent Size of the major axis in arcmin
+11. *Classification - Hubble-Vaucouleurs tuning fork
 
 *These are the fields added to the base class of target astrophysical attributes specific to galaxies. An additional attribute might be a pointer or level of indirection providing access to various catalogs regarding the galaxy.
 
