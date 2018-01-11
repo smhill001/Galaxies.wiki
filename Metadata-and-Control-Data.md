@@ -20,6 +20,8 @@ The metadata fields are:
 
 ## Galaxy Parameters
 A key thing here is that I need a way to add tracability to the original source studies yielding the galaxy parameters. I may even need to add the capability to add alternate versions of the parameters.
+
+The fields are:
 1. Target - This is an identifier, a Messier number or NGC number
 2. Target Type - Indicates the type of target. In this case "Galaxies." The field is primarily used for control or potentially for automatically building file paths
 3. RA2000 - The J2000 right ascension in degrees. 
