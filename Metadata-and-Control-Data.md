@@ -18,18 +18,12 @@ The metadata fields are:
 11. Ytype - This is the y-axis type, either 'log' or 'lin'
 12. Catalog - This is the catalog file name for either observations or reference. THIS SHOULD BE SEPARATED OUT INTO ASTROPHYSICAL PROPERTIES FOR REFERENCE CATALOGS AND INTO MEASUREMENT CONFIGURATION FOR OBSERVATION LISTS.
 
-`Target,TType,RA2000,DE2000,X0,X1,DX,Y0,Y1,DY,Ytype,Catalog,PA,Incl,Dist`
-`M33,Galaxies,23.4625,30.660277,0,40,2,0,30,2,Lin,HII_Tags01.csv,23.0,54.0,2.723E6`
-`M81,Galaxies,148.8875,69.06583,0,20,2,0,30,2,Lin,Hill_H_II_Tags.csv,58.0,157.0,11.74E6`
-`M101,Galaxies,210.8000,54.34861,0,40,2,0,80,20,Lin,M101_H_II_Tags.csv,0.0,0.0,20.87E6`
-
-I think the code that reads this configuration file may exist (in part?) in other repositories and should be consolidated under a meta-data project.
 ## Galaxy Parameters
 
 1. Target - This is an identifier, a Messier number or NGC number
 2. Target Type - Indicates the type of target. In this case "Galaxies." The field is primarily used for control or potentially for automatically building file paths
-3. RA2000 - The J2000 right ascension in degrees. MOVE TO ASTROPHYSICS FILE.
-4. DE2000 - The J2000 declination in degrees. MOVE TO ASTROPHYSICS FILE.
+3. RA2000 - The J2000 right ascension in degrees. 
+4. DE2000 - The J2000 declination in degrees.
 13. PA - This is the galaxy's position angle. MOVE TO ASTROPHYSICS FILE.
 14. Incl - This is the galaxy's inclination angle. MOVE TO ASTROPHYSICS FILE.
 15. Dist - This is the galaxies distance in light years (TBC).  MOVE TO ASTROPHYSICS FILE.
