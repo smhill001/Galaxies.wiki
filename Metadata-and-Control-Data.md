@@ -29,10 +29,12 @@ The fields are:
 5. Distance - This is the galaxies distance in light years (TBC).
 6. DistUnits - Depends on type of object, e.g., "AU" or "LY"
 7. mV - Visual band integrated magnitude
-13. PA* - This is the galaxy's position angle.
-14. Incl* - This is the galaxy's inclination angle.
-16. AppSize* - Apparent Size of the major axis in arcmin.
-11. Classification - Tully-Fisher
+8. PA* - This is the galaxy's position angle.
+9. Incl* - This is the galaxy's inclination angle.
+10. AppSize* - Apparent Size of the major axis in arcmin.
+11. Classification* - Tully-Fisher
+
+*These are the fields added to the base class of target astrophysical attributes specific to galaxies. An additional attribute might be a pointer or level of indirection providing access to various catalogs regarding the galaxy.
 
 ## Measurements (**not** a Measurement Configuration File)
 This file currently contains the point-and-click source locations of HII regions from working with Aladin. There is one file per galaxy. The files exported by Aladin have been converted to CSVs for ease of reading by Python. 
