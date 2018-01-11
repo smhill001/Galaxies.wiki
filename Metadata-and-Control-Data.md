@@ -7,14 +7,15 @@ At this time (1/10/18) I believe the best model for metadata is to have three fi
 The purpose of this configuration file is to provide all metadata needed to create a given plot. This metadata is adjusted according to the intent of the plot and depending on the astronomical targets. This is a text file that is read and instantiated by the class spec_plot_params <<<fix>>>. This file is co-located with the source code for the Galaxies project and as such is also configuration managed in Git. The current version of this file includes data that should be moved to a yet to be created astrophysical properties file.
 
 The metadata fields are:
-1. Plot - This is an identifier or label for the target plot. It may be an object identifier (Messier or NGC number) or project identifier
-2. Plot Type - Indicates the type of target. In this case "Galaxies." The field is primarily used for control or potentially for automatically building file paths
+1. PlotID - This is an identifier or label for the target plot. It may be an object identifier (Messier or NGC number) or project identifier
+2. Plot Type - Indicates the type of target. Options for galaxy plotting are: "POSHist", "POSDensity", "POSLocation." Eventually I might like to use an additional parameter to separate out the coordinate system from the type of plot, e.g., "POS" would be separated from "HIST" so that we could use galaxy coordinates.
 5. X0 - This is the beginning x-axis value for the plot, here the minimum radial distance from the galaxy center in arcmin.
 6. X1 - This is the ending x-axis value for the plot, here the maximum radial distance from the galaxy center in arcmin.
-7. DX - This is the x-axis increment, in this case radial bin size in arcmin. It is also the increment for tick marks.
-8. Y0 - This is the beginning y-axis value for the plot, here general set to zero for the histogram plot. NOTE THAT FOR THE POS DENSITY PLOT, Y1 IS HARD CODED. THIS SHOULD BE DONE AS A SEPARATE PLOT TYPE, JUST LIKE ITS DONE FOR BINARY STARS.
-9. Y1 - This is the ending y-axis value for the plot, here set to be above the maximum expected in histogram plot. NOTE THAT FOR THE POS DENSITY PLOT, Y1 IS HARD CODED. THIS SHOULD BE DONE AS A SEPARATE PLOT TYPE, JUST LIKE ITS DONE FOR BINARY STARS.
-10. Dx - This is the y-axis increment for tick marks on the histogram plot.
+7. DX - This is the x-axis increment, in this case radial bin size. It is also the increment for tick marks.
+8. Xtype - This is the x-axis type, either 'log' or 'lin'
+8. Y0 - This is the beginning y-axis value for the plot, here general set to zero for the histogram or density plots.
+9. Y1 - This is the ending y-axis value for the plot, here set to be above the maximum expected plot value.
+10. DY - This is the y-axis increment for tick marks on the histogram plot.
 11. Ytype - This is the y-axis type, either 'log' or 'lin'
 12. Data List - This is list of actual data to be plotted. In most cases (1/11/18) it will be pointed at a measurement file. Note that this is where a level of indirection would be added in order to plot multiple data sets or multiple objects on a single chart. That level of indirection requires the use of an intermediary measurement configuration file.
 
