@@ -24,9 +24,9 @@ A key thing here is that I need a way to add tracability to the original source 
 2. Target Type - Indicates the type of target. In this case "Galaxies." The field is primarily used for control or potentially for automatically building file paths
 3. RA2000 - The J2000 right ascension in degrees. 
 4. DE2000 - The J2000 declination in degrees.
-13. PA - This is the galaxy's position angle. MOVE TO ASTROPHYSICS FILE.
-14. Incl - This is the galaxy's inclination angle. MOVE TO ASTROPHYSICS FILE.
-15. Dist - This is the galaxies distance in light years (TBC).  MOVE TO ASTROPHYSICS FILE.
+13. PA - This is the galaxy's position angle.
+14. Incl - This is the galaxy's inclination angle.
+15. Dist - This is the galaxies distance in light years (TBC).
 16. AppSize - Apparent Size of the major axis in arcmin.
 
 ## Measurements (**not** a Measurement Configuration File)
