@@ -26,10 +26,13 @@ The fields are:
 2. Target Type - Indicates the type of target. In this case "Galaxies." The field is primarily used for control or potentially for automatically building file paths
 3. RA2000 - The J2000 right ascension in degrees. 
 4. DE2000 - The J2000 declination in degrees.
-13. PA - This is the galaxy's position angle.
-14. Incl - This is the galaxy's inclination angle.
-15. Dist - This is the galaxies distance in light years (TBC).
-16. AppSize - Apparent Size of the major axis in arcmin.
+5. Distance - This is the galaxies distance in light years (TBC).
+6. DistUnits - Depends on type of object, e.g., "AU" or "LY"
+7. mV - Visual band integrated magnitude
+13. PA* - This is the galaxy's position angle.
+14. Incl* - This is the galaxy's inclination angle.
+16. AppSize* - Apparent Size of the major axis in arcmin.
+11. Classification - Tully-Fisher
 
 ## Measurements (**not** a Measurement Configuration File)
 This file currently contains the point-and-click source locations of HII regions from working with Aladin. There is one file per galaxy. The files exported by Aladin have been converted to CSVs for ease of reading by Python. 
